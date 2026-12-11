@@ -31,7 +31,7 @@ export const series = [
     ],
     "pgr": true,
     "publishedAt": "2026-11-19T03:00:00.000Z",
-    "image": "/assets/blog-01.webp",
+    "image": "/assets/blog-01.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -66,7 +66,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2026-11-26T12:00:00.000Z",
-    "image": "/assets/blog-02.webp",
+    "image": "/assets/blog-02.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -101,7 +101,7 @@ export const series = [
     ],
     "pgr": true,
     "publishedAt": "2026-12-03T12:00:00.000Z",
-    "image": "/assets/blog-03.webp",
+    "image": "/assets/blog-03.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -136,7 +136,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2026-12-10T12:00:00.000Z",
-    "image": "/assets/blog-04.webp",
+    "image": "/assets/blog-04.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -171,7 +171,7 @@ export const series = [
     ],
     "pgr": true,
     "publishedAt": "2026-12-17T12:00:00.000Z",
-    "image": "/assets/blog-05.webp",
+    "image": "/assets/blog-05.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -206,7 +206,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2026-12-24T12:00:00.000Z",
-    "image": "/assets/blog-06.webp",
+    "image": "/assets/blog-06.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -241,7 +241,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2026-12-31T12:00:00.000Z",
-    "image": "/assets/blog-07.webp",
+    "image": "/assets/blog-07.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -276,7 +276,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2027-01-07T12:00:00.000Z",
-    "image": "/assets/blog-08.webp",
+    "image": "/assets/blog-08.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -311,7 +311,7 @@ export const series = [
     ],
     "pgr": true,
     "publishedAt": "2027-01-14T12:00:00.000Z",
-    "image": "/assets/blog-09.webp",
+    "image": "/assets/blog-09.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -346,7 +346,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2027-01-21T12:00:00.000Z",
-    "image": "/assets/blog-10.webp",
+    "image": "/assets/blog-10.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -381,7 +381,7 @@ export const series = [
     ],
     "pgr": false,
     "publishedAt": "2027-01-28T12:00:00.000Z",
-    "image": "/assets/blog-11.webp",
+    "image": "/assets/blog-11.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   },
@@ -416,7 +416,7 @@ export const series = [
     ],
     "pgr": true,
     "publishedAt": "2027-02-04T12:00:00.000Z",
-    "image": "/assets/blog-12.webp",
+    "image": "/assets/blog-12.svg",
     "imageWidth": 1200,
     "imageHeight": 675
   }
