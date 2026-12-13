@@ -1,0 +1,33 @@
+.eg-hero{padding:clamp(.65rem,2.3vw,2rem) 0 0}
+.eg-gallery{margin:0}
+.eg-photos{aspect-ratio:2/1;background:#18354b;border-radius:clamp(.85rem,2.8vw,2rem);overflow:hidden}
+.eg-photos img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.eg-hero [hidden]{display:none!important}
+.eg-gallery figcaption{padding:.35rem .1rem .8rem;text-align:right;font-size:.78rem;color:#47586a}
+.eg-marquee{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:clamp(1.2rem,3vw,3.2rem);align-items:center;padding:clamp(.3rem,2vw,1.8rem) 0 clamp(1.8rem,4.5vw,3.75rem)}
+.eg-intro{min-width:0}
+.eg-intro h1{font-size:clamp(2rem,4.1vw,3.85rem);line-height:1.06;letter-spacing:-.055em;margin:.55rem 0 .9rem}
+.eg-intro h1 em{font-style:normal;color:#245f73}
+.eg-intro p{margin:0 0 1rem;max-width:44ch;color:#40546a}
+.eg-intro .hero-actions{gap:.65rem 1rem;flex-wrap:wrap}
+.eg-intro .hero-note{margin-top:.85rem}
+.eg-feature{--eg-ink:#f8fcff;position:relative;overflow:hidden;min-width:0;background:linear-gradient(145deg,#102b49,#174761);border-radius:1.15rem;color:var(--eg-ink);padding:clamp(1rem,2.6vw,1.8rem)}
+.eg-feature-head{display:flex;justify-content:space-between;gap:.5rem;color:#bbdce1;font-size:.74rem;letter-spacing:.11em;font-weight:710;text-transform:uppercase}
+.eg-panels{display:grid;margin:.55rem 0}
+.eg-panel{grid-area:1/1;color:var(--eg-ink);border-radius:.55rem;padding:.35rem 0;min-width:0;text-decoration:none;overflow-wrap:anywhere}
+.eg-panel strong,.eg-panel span,.eg-panel b{display:block}
+.eg-panel strong{font-size:clamp(1.25rem,2.45vw,1.9rem);line-height:1.13;min-block-size:2.26em;margin-bottom:.5rem}
+.eg-panel span{line-height:1.45;color:#e3edf5;min-block-size:2.9em;font-size:.95rem}
+.eg-panel b{display:inline-flex;align-items:center;gap:.45rem;color:#bfdfe8;font-size:.9rem;margin-top:.65rem;text-decoration:underline;text-underline-offset:.18em}
+.eg-panel svg{width:1rem;height:1rem}
+.eg-panel:hover b{color:white}.eg-panel:focus-visible,.eg-controls button:focus-visible{outline:3px solid #aadbeb;outline-offset:3px}
+.eg-controls{display:flex;gap:.45rem}
+.eg-controls button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:.25rem .75rem;border:1px solid #7898ab;border-radius:999px;color:#f8fcff;background:transparent;font:inherit;font-size:.88rem;cursor:pointer}
+.eg-controls button:hover{background:#31627c}
+.eg-meter{margin-top:.85rem;height:3px;border-radius:999px;background:#41647a;overflow:hidden}
+.eg-meter i{display:block;width:100%;height:100%;background:#a5e5ef;transform:scaleX(0);transform-origin:left center}
+.eg-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.eg-hero .eg-enter{animation:egReveal .48s ease-out both}
+@keyframes egReveal{from{opacity:.45}to{opacity:1}}
+@media (max-width:780px){.eg-marquee{grid-template-columns:minmax(0,1fr)}.eg-photos{aspect-ratio:4/3}.eg-panel span{min-block-size:3.35em}}
+@media (prefers-reduced-motion:reduce){.eg-hero .eg-enter{animation:none}}
