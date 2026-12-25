@@ -123,5 +123,91 @@ export const articles = [
    "Reúna um retrato simples: quais setores movimentam cargas, que tipos de volume são mais frequentes, em quais horários o ritmo aumenta, quais equipamentos de apoio já existem e quais documentos de gestão de riscos a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como a movimentação de cargas acontece na sua empresa."
   ]
  ]
+},
+{
+ "slug": "ergonomia-em-quatro-barras-por-onde-comecar",
+ "title": "Ergonomia em Quatro Barras: por onde começar na sua empresa",
+ "description": "Guia de ergonomia para empresas de Quatro Barras e da Região Metropolitana de Curitiba: indústria, logística e serviços, avaliação preliminar, AET, NR-17 e como organizar o primeiro passo.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-quatro-barras.svg",
+ "alt": "Especialista de ergonomia com prancheta observa trabalhadores em bancada de produção industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "consultoria-em-ergonomia",
+ "faq": [
+  "A ErghoPrev atende empresas em Quatro Barras?",
+  "Sim. A ErghoPrev atende Curitiba e a Região Metropolitana, o que inclui Quatro Barras. O atendimento começa entendendo a atividade da empresa, os postos envolvidos e o motivo da demanda, para então orientar se o caminho é avaliação preliminar, AET, consultoria, treinamento ou projeto ergonômico.",
+  "Indústria e logística também precisam de ergonomia?",
+  "Sim. Bancadas de produção, montagem, expedição, separação de pedidos e movimentação de materiais envolvem esforço, repetição, posturas e alcances que precisam ser observados. A NR-17 trata das condições de trabalho de forma ampla, e a avaliação considera a tarefa real de cada setor, sem presumir uma regra idêntica para toda empresa.",
+  "Por onde uma empresa de Quatro Barras começa?",
+  "Pelo reconhecimento da própria realidade: quais setores concentram queixas, quais tarefas exigem mais esforço ou repetição e quais documentos de gestão de riscos já existem. Com esse retrato inicial, a avaliação ergonômica preliminar ajuda a definir prioridades e se há necessidade de aprofundamento por AET."
+ ],
+ "content": [
+  [
+   "Um polo industrial e logístico no caminho da serra",
+   "Quatro Barras integra a Região Metropolitana de Curitiba com um perfil forte de indústria, logística e serviços de apoio, em empresas instaladas ao longo das rodovias e nos distritos industriais da cidade. Fábricas, centros de distribuição, transportadoras e prestadoras de serviço convivem com tarefas de produção, expedição, manutenção e atendimento que exigem muito do corpo e da atenção de quem trabalha. É nesse trabalho real, e não em um modelo genérico, que a ergonomia precisa ser observada."
+  ],
+  [
+   "O que observar em produção, estoque e expedição",
+   "Em bancadas de montagem e produção, os pontos de atenção costumam ser a altura da superfície de trabalho, o alcance de peças e ferramentas, a repetição dos movimentos e o tempo na mesma postura. Em estoque e expedição, entram o peso e a frequência da movimentação de materiais, os trajetos percorridos e os dias de pico. Nos escritórios e áreas administrativas da mesma empresa, a conversa muda: telas, cadeiras, organização da mesa e pausas entram no foco. Uma avaliação séria diferencia esses contextos em vez de aplicar a mesma receita em todos os setores."
+  ],
+  [
+   "Avaliação preliminar, AET e gestão de riscos",
+   "A NR-17 prevê a avaliação ergonômica preliminar como etapa inicial de reconhecimento e estabelece situações em que a análise deve ser aprofundada pela Análise Ergonômica do Trabalho, a AET. As informações levantadas conversam com o gerenciamento de riscos ocupacionais e com o PGR da empresa, previsto na NR-01, apoiando um plano de ação com prioridades e responsáveis. Documento isolado, sem conexão com a gestão, tende a virar papel arquivado."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na Região Metropolitana",
+   "Empresas de Quatro Barras que pesquisam ergonomia costumam perguntar também sobre laudo ergonômico, AET para indústria e logística, treinamento de equipes, ergonomia para trabalho em pé e como preparar a empresa para uma exigência de cliente ou fiscalização. Cada resposta depende do setor, do número de postos e do motivo da demanda. O que não muda é o caminho: entender a tarefa, avaliar com critério e transformar achados em medidas acompanhadas."
+  ],
+  [
+   "Primeiro passo para empresas de Quatro Barras",
+   "Organize o básico antes do contato: ramo de atividade, região da cidade onde a unidade fica, setores com mais queixas, número aproximado de postos e documentos de segurança e saúde que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa. Com esse retrato, a ErghoPrev orienta o escopo adequado para a sua realidade em Quatro Barras ou em outra cidade da Região Metropolitana. Fale com a equipe pelo (41) 99780-1951 e conte como é o trabalho na sua empresa."
+  ]
+ ]
+},
+{
+ "slug": "ergonomia-para-motoristas-e-transporte-em-curitiba-como-avaliar",
+ "title": "Ergonomia para motoristas e transporte em Curitiba: como avaliar a cabine e a rotina",
+ "description": "Guia de ergonomia para empresas de transporte, frotas e logística de Curitiba e Região Metropolitana: postura na cabine, vibração, jornada, carga e descarga, NR-17 e quando a avaliação pede AET.",
+ "category": "Guia",
+ "image": "/assets/conteudo-motoristas-transporte-curitiba.svg",
+ "alt": "Motorista ajusta o banco dentro da cabine de caminhão em pátio de transportadora",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "analise-ergonomica-do-trabalho",
+ "faq": [
+  "Ergonomia também vale para quem trabalha dirigindo?",
+  "Sim. A cabine é um posto de trabalho: banco, volante, pedais, espelhos, vibração do veículo, tempo sentado e organização da jornada fazem parte das condições de trabalho que a NR-17 considera. A avaliação observa a atividade real do motorista, incluindo esperas, manobras e, quando houver, carga e descarga.",
+  "Ajustar o banco resolve a ergonomia do motorista?",
+  "Não sozinho. O ajuste do banco e do volante é um ponto importante, mas a análise também considera a duração e a distribuição da jornada, as pausas, o tipo de trajeto, a vibração, o esforço ao entrar e sair da cabine e as tarefas fora do veículo. Recomendação útil nasce da rotina completa, e não de um item isolado.",
+  "Quando uma transportadora deve procurar uma avaliação?",
+  "Quando há queixas recorrentes da equipe, afastamentos ligados ao trabalho, troca ou ampliação da frota, mudança de rotas e escalas ou uma exigência de cliente ou fiscalização. A avaliação ergonômica preliminar ajuda a reconhecer a situação e a definir se há necessidade de aprofundamento por meio da AET."
+ ],
+ "content": [
+  [
+   "A cabine também é um posto de trabalho",
+   "Empresas de transporte e logística de Curitiba e da Região Metropolitana costumam pensar ergonomia só para o escritório e o armazém. Mas quem passa o turno ao volante trabalha em um posto como outro qualquer: banco, volante, pedais, comandos, espelhos e telas precisam se ajustar à pessoa, e não o contrário. Somam-se a vibração do veículo, o tempo prolongado sentado, a atenção contínua ao trânsito e as tarefas fora da cabine, como conferir carga, abrir e fechar carroceria e movimentar volumes. Ergonomia para motoristas é olhar para esse conjunto."
+  ],
+  [
+   "Postura, banco e comandos: o que observar na prática",
+   "Os pontos de atenção mais frequentes são a regulagem e o estado do banco, incluindo apoio lombar e suspensão, a distância e a altura do volante, o alcance de pedais e comandos, a visibilidade dos espelhos e do painel e o espaço para entrar e sair da cabine com segurança. Também importa o contraste entre veículos da mesma frota: trocar de caminhão a cada escala muda ajustes e referências, e o motorista nem sempre tem tempo ou orientação para refazer a regulagem a cada troca."
+  ],
+  [
+   "A jornada pesa tanto quanto o banco",
+   "Postura não explica tudo. A organização do trabalho do motorista envolve duração da jornada, distribuição das entregas e coletas, tempo de espera em docas e pátios, trabalho noturno, pressão por prazos e possibilidades reais de pausa. Uma rota bem planejada, com esperas organizadas e pausas possíveis, reduz sobrecarga de um jeito que nenhum acessório de cabine resolve sozinho. Por isso a avaliação considera a rotina completa, do início do turno à última entrega, e não apenas uma foto do banco."
+  ],
+  [
+   "Carga, descarga e o trabalho fora da cabine",
+   "Em muitas operações, o esforço maior está fora do volante: subir e descer da carroceria, movimentar volumes, operar equipamentos de apoio e trabalhar em docas com alturas variadas. Peso, frequência, altura de pega e trajeto entram na análise, como em qualquer movimentação de materiais tratada pela NR-17. Quando a empresa separa o que é tarefa de dirigir do que é tarefa de movimentar carga, fica mais fácil definir medidas que funcionam de verdade para cada uma."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia no transporte",
+   "Quem pesquisa ergonomia para motoristas em Curitiba costuma perguntar também sobre AET para transportadoras, laudo ergonômico para frotas, treinamento de NR-17 para equipes de estrada e como o tema entra no PGR da empresa. As respostas dependem do tipo de operação, urbana ou rodoviária, do tamanho da frota e das tarefas fora da cabine. Escopo, formato e agenda de uma avaliação são confirmados diretamente com a equipe, conforme a realidade da empresa, sem pacote fechado presumido."
+  ],
+  [
+   "Como preparar a avaliação na sua empresa",
+   "Reúna um retrato simples: tipos de veículo e de rota, duração média dos turnos, tarefas que o motorista executa fora da cabine, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua frota em Curitiba ou na Região Metropolitana."
+  ]
+ ]
 }
 ];
