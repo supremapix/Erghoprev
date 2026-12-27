@@ -209,5 +209,91 @@ export const articles = [
    "Reúna um retrato simples: tipos de veículo e de rota, duração média dos turnos, tarefas que o motorista executa fora da cabine, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua frota em Curitiba ou na Região Metropolitana."
   ]
  ]
+},
+{
+ "slug": "ergonomia-em-campina-grande-do-sul-por-onde-comecar",
+ "title": "Ergonomia em Campina Grande do Sul: por onde começar na sua empresa",
+ "description": "Guia de ergonomia para empresas de Campina Grande do Sul e da Região Metropolitana de Curitiba: indústria, comércio e serviços, avaliação preliminar, AET, NR-17 e como organizar o primeiro passo.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-campina-grande-do-sul.svg",
+ "alt": "Especialista de ergonomia com prancheta observa trabalhadores em bancada de produção industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "consultoria-em-ergonomia",
+ "faq": [
+  "A ErghoPrev atende empresas em Campina Grande do Sul?",
+  "Sim. A ErghoPrev atende Curitiba e a Região Metropolitana, o que inclui Campina Grande do Sul. O atendimento começa entendendo a atividade da empresa, os postos envolvidos e o motivo da demanda, para então orientar se o caminho é avaliação preliminar, AET, consultoria, treinamento ou projeto ergonômico.",
+  "Que tipos de empresa em Campina Grande do Sul precisam olhar para a ergonomia?",
+  "Indústrias, centros de distribuição, comércios e prestadoras de serviço, ou seja, qualquer empresa com postos de produção, estoque, atendimento ou escritório. A NR-17 trata das condições de trabalho de forma ampla, e a avaliação considera a tarefa real de cada setor, sem presumir uma regra idêntica para toda empresa.",
+  "Por onde uma empresa de Campina Grande do Sul começa?",
+  "Pelo reconhecimento da própria realidade: quais setores concentram queixas, quais tarefas exigem mais esforço, repetição ou tempo na mesma postura e quais documentos de gestão de riscos já existem. Com esse retrato inicial, a avaliação ergonômica preliminar ajuda a definir prioridades e se há necessidade de aprofundamento por AET."
+ ],
+ "content": [
+  [
+   "Indústria, logística e serviços na porta da Região Metropolitana",
+   "Campina Grande do Sul integra a Região Metropolitana de Curitiba com um perfil marcado por indústrias, galpões logísticos, comércios e serviços que atendem tanto a cidade quanto o eixo da BR-116. São empresas de portes variados, muitas em crescimento, com postos de produção, expedição, atendimento e escritório convivendo no mesmo endereço. É nesse trabalho real, com suas tarefas, ritmos e equipamentos, que a ergonomia precisa ser observada, e não em um modelo genérico copiado de outra operação."
+  ],
+  [
+   "O que observar em produção, estoque, balcão e escritório",
+   "Em bancadas de produção e montagem, os pontos de atenção costumam ser a altura da superfície de trabalho, o alcance de peças e ferramentas, a repetição dos movimentos e o tempo na mesma postura. Em estoque e expedição, entram o peso e a frequência da movimentação de materiais e os trajetos percorridos. No comércio, pesam o trabalho em pé prolongado, o balcão e o caixa. No escritório, a conversa muda: telas, cadeiras, organização da mesa e pausas entram no foco. Uma avaliação séria diferencia esses contextos em vez de aplicar a mesma receita em todos os setores."
+  ],
+  [
+   "Avaliação preliminar, AET e gestão de riscos",
+   "A NR-17 prevê a avaliação ergonômica preliminar como etapa inicial de reconhecimento das situações de trabalho e estabelece hipóteses em que a análise deve ser aprofundada pela Análise Ergonômica do Trabalho, a AET. As informações levantadas conversam com o gerenciamento de riscos ocupacionais e com o PGR da empresa, previsto na NR-01, apoiando um plano de ação com prioridades e responsáveis. Documento isolado, sem conexão com a gestão, tende a virar papel arquivado."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na Região Metropolitana",
+   "Empresas de Campina Grande do Sul que pesquisam ergonomia costumam perguntar também sobre laudo ergonômico, AET para indústria e logística, ergonomia em Quatro Barras e em Colombo, treinamento de equipes e como preparar a empresa para uma exigência de cliente ou fiscalização. Cada resposta depende do setor, do número de postos e do motivo da demanda. O que não muda é o caminho: entender a tarefa, avaliar com critério e transformar achados em medidas acompanhadas."
+  ],
+  [
+   "Primeiro passo para empresas de Campina Grande do Sul",
+   "Organize o básico antes do contato: ramo de atividade, região da cidade onde a unidade fica, setores com mais queixas, número aproximado de postos e documentos de segurança e saúde que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa. Com esse retrato, a ErghoPrev orienta o escopo adequado para a sua realidade em Campina Grande do Sul ou em outra cidade da Região Metropolitana. Fale com a equipe pelo (41) 99780-1951 e conte como é o trabalho na sua empresa."
+  ]
+ ]
+},
+{
+ "slug": "ergonomia-no-comercio-e-varejo-em-curitiba-como-avaliar",
+ "title": "Ergonomia no comércio e no varejo em Curitiba: como avaliar balcão, caixa e estoque",
+ "description": "Guia de ergonomia para lojas e comércios de Curitiba e Região Metropolitana: trabalho em pé, balcão, caixa, provador e estoque de loja, NR-17, avaliação preliminar e quando a análise pede AET.",
+ "category": "Guia",
+ "image": "/assets/conteudo-comercio-varejo-curitiba.svg",
+ "alt": "Vendedora e operadora de caixa trabalham no balcão de uma loja de roupas com provadores ao fundo",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "analise-ergonomica-do-trabalho",
+ "faq": [
+  "Ergonomia também se aplica a lojas e comércios?",
+  "Sim. Balcão, caixa, provador, estoque de loja e atendimento ao cliente são postos e atividades de trabalho como outros quaisquer. A NR-17 trata das condições de trabalho de forma ampla, incluindo organização do trabalho, mobiliário, equipamentos e movimentação de materiais, o que alcança a rotina de quem vende, opera o caixa e repõe mercadorias.",
+  "Trabalhar em pé o dia todo é o principal ponto de atenção no varejo?",
+  "É um dos principais, mas não o único. A avaliação também observa a altura e a profundidade do balcão, o alcance de produtos e equipamentos no caixa, a frequência de agachamentos e alcances altos nas prateleiras, a movimentação de caixas no estoque e como pausas e rodízios são organizados ao longo do turno e dos dias de pico.",
+  "Quando uma loja deve procurar uma avaliação ergonômica?",
+  "Quando há queixas recorrentes da equipe, afastamentos ligados ao trabalho, reforma ou abertura de nova unidade, mudança de layout ou uma exigência recebida. A avaliação ergonômica preliminar ajuda a reconhecer a situação e a definir se há necessidade de aprofundamento por meio da AET."
+ ],
+ "content": [
+  [
+   "A loja também é um ambiente de trabalho",
+   "Quem pensa em ergonomia costuma imaginar escritório ou fábrica, mas o comércio e o varejo de Curitiba e da Região Metropolitana concentram uma rotina intensa: atendimento em pé por horas, operação de caixa, organização de provadores, reposição de prateleiras e movimentação de mercadorias entre o estoque e o salão de vendas. Cada uma dessas tarefas tem exigências próprias sobre o corpo e a atenção de quem trabalha, e é esse conjunto que a ergonomia observa."
+  ],
+  [
+   "Balcão e caixa: onde a postura encontra o atendimento",
+   "No balcão e no caixa, os pontos de atenção mais frequentes são a altura e a profundidade da superfície de trabalho, a posição da tela, do teclado e da leitora de código, o alcance de sacolas, produtos e da gaveta, e a alternância entre ficar em pé parado e se movimentar. Um caixa bem pensado permite atender sem torções repetidas do tronco nem alcances forçados a cada venda. Como o ritmo muda entre dias comuns e dias de pico, a avaliação considera a rotina real, incluindo os horários de maior movimento."
+  ],
+  [
+   "Trabalho em pé, provador e salão de vendas",
+   "Vendedores e atendentes passam grande parte do turno em pé, caminhando entre prateleiras, cabines e clientes. Entram na análise o piso e o calçado de trabalho, a possibilidade de alternar posturas e de fazer pausas, a altura das prateleiras e araras mais usadas, o esforço para alcançar peças altas ou pesadas e a organização do provador, com idas e vindas constantes e manuseio contínuo de roupas e cabides. Pequenos ajustes de layout e de organização costumam fazer diferença quando nascem dessa observação, e não de uma regra pronta."
+  ],
+  [
+   "O estoque da loja e a movimentação de mercadorias",
+   "Atrás do salão, o estoque concentra outra parcela do esforço: receber caixas, conferir, etiquetar, dobrar, pendurar e repor. Peso, frequência, altura das prateleiras e trajetos entre estoque e salão entram na análise, como em qualquer movimentação de materiais tratada pela NR-17. Em datas de maior movimento, quando chegam coleções e reforços de mercadoria, esse esforço se intensifica, e a organização do trabalho precisa acompanhar esse ritmo."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia no varejo",
+   "Quem pesquisa ergonomia no comércio em Curitiba costuma perguntar também sobre ergonomia para trabalho em pé, AET para lojas, laudo ergonômico, treinamento de NR-17 para equipes de atendimento e como o tema entra no PGR da empresa. As respostas dependem do formato da loja, do número de postos e do mix de tarefas de cada função. Escopo, formato e agenda de uma avaliação são confirmados diretamente com a equipe, conforme a realidade da empresa, sem pacote fechado presumido."
+  ],
+  [
+   "Como preparar a avaliação na sua loja",
+   "Reúna um retrato simples: segmentos e tamanho da loja, funções existentes (caixa, vendas, estoque, provador), número aproximado de postos, turnos e dias de pico, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua loja em Curitiba ou na Região Metropolitana."
+  ]
+ ]
 }
 ];
