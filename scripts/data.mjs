@@ -295,5 +295,88 @@ export const articles = [
    "Reúna um retrato simples: segmentos e tamanho da loja, funções existentes (caixa, vendas, estoque, provador), número aproximado de postos, turnos e dias de pico, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua loja em Curitiba ou na Região Metropolitana."
   ]
  ]
+},
+{
+ "slug": "ergonomia-em-almirante-tamandare-por-onde-comecar",
+ "title": "Ergonomia em Almirante Tamandaré: por onde começar na sua empresa",
+ "description": "Guia de ergonomia para empresas de Almirante Tamandaré e da Região Metropolitana de Curitiba: indústria, logística, comércio e serviços, avaliação preliminar, AET, NR-17 e como organizar o primeiro passo.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-almirante-tamandare.svg",
+ "alt": "Especialista de ergonomia com prancheta observa trabalhadores em bancada de produção industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "consultoria-em-ergonomia",
+ "faq": [
+  "A ErghoPrev atende empresas em Almirante Tamandaré?",
+  "Sim. A ErghoPrev atende Curitiba e a Região Metropolitana, o que inclui Almirante Tamandaré. O atendimento começa entendendo a atividade da empresa, os postos envolvidos e o motivo da demanda, para então orientar se o caminho é avaliação preliminar, AET, consultoria, treinamento ou projeto ergonômico.",
+  "Que tipos de empresa em Almirante Tamandaré precisam olhar para a ergonomia?",
+  "Indústrias, galpões logísticos, comércios e prestadoras de serviço, ou seja, qualquer empresa com postos de produção, estoque, atendimento ou escritório. A NR-17 trata das condições de trabalho de forma ampla, e a avaliação considera a tarefa real de cada setor, sem presumir uma regra idêntica para toda empresa.",
+  "Por onde uma empresa de Almirante Tamandaré começa?",
+  "Pelo reconhecimento da própria realidade: quais setores concentram queixas, quais tarefas exigem mais esforço, repetição ou tempo na mesma postura e quais documentos de gestão de riscos já existem. Com esse retrato inicial, a avaliação ergonômica preliminar ajuda a definir prioridades e se há necessidade de aprofundamento por AET."
+ ],
+ "content": [
+  [
+   "Indústria, cerâmica, logística e serviços na Região Metropolitana",
+   "Almirante Tamandaré integra a Região Metropolitana de Curitiba com um perfil marcado por indústrias, atividades ligadas a minerais e cerâmica, galpões, comércios e serviços que atendem a cidade e o eixo em direção a Curitiba. São empresas de portes variados, com postos de produção, expedição, atendimento e escritório convivendo na mesma operação. É nesse trabalho real, com suas tarefas, ritmos e equipamentos, que a ergonomia precisa ser observada, e não em um modelo genérico copiado de outra empresa."
+  ],
+  [
+   "O que observar em produção, estoque, balcão e escritório",
+   "Em bancadas de produção e montagem, os pontos de atenção costumam ser a altura da superfície de trabalho, o alcance de peças e ferramentas, a repetição dos movimentos e o tempo na mesma postura. Em estoque e expedição, entram o peso e a frequência da movimentação de materiais e os trajetos percorridos. No comércio, pesam o trabalho em pé prolongado, o balcão e o caixa. No escritório, a conversa muda: telas, cadeiras, organização da mesa e pausas entram no foco. Uma avaliação séria diferencia esses contextos em vez de aplicar a mesma receita em todos os setores."
+  ],
+  [
+   "Avaliação preliminar, AET e gestão de riscos",
+   "A NR-17 prevê a avaliação ergonômica preliminar como etapa inicial de reconhecimento das situações de trabalho e estabelece hipóteses em que a análise deve ser aprofundada pela Análise Ergonômica do Trabalho, a AET. As informações levantadas conversam com o gerenciamento de riscos ocupacionais e com o PGR da empresa, previsto na NR-01, apoiando um plano de ação com prioridades e responsáveis. Documento isolado, sem conexão com a gestão, tende a virar papel arquivado."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na Região Metropolitana",
+   "Empresas de Almirante Tamandaré que pesquisam ergonomia costumam perguntar também sobre laudo ergonômico, AET para indústria e logística, ergonomia em Rio Branco do Sul e em Colombo, treinamento de equipes e como preparar a empresa para uma exigência de cliente ou fiscalização. Cada resposta depende do setor, do número de postos e do motivo da demanda. O que não muda é o caminho: entender a tarefa, avaliar com critério e transformar achados em medidas acompanhadas."
+  ],
+  [
+   "Primeiro passo para empresas de Almirante Tamandaré",
+   "Organize o básico antes do contato: ramo de atividade, região da cidade onde a unidade fica, setores com mais queixas, número aproximado de postos e documentos de segurança e saúde que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa. Com esse retrato, a ErghoPrev orienta o escopo adequado para a sua realidade em Almirante Tamandaré ou em outra cidade da Região Metropolitana. Fale com a equipe pelo (41) 99780-1951 e conte como é o trabalho na sua empresa."
+  ]
+ ]
+},
+{
+ "slug": "ergonomia-em-clinicas-laboratorios-e-servicos-de-saude-em-curitiba-como-avaliar",
+ "title": "Ergonomia em clínicas, laboratórios e serviços de saúde em Curitiba: como avaliar recepção, bancada e atendimento",
+ "description": "Guia de ergonomia para clínicas, laboratórios e serviços de saúde de Curitiba e Região Metropolitana: recepção, bancada de análises, coleta, atendimento e movimentação de pacientes, NR-17, avaliação preliminar e quando a análise pede AET.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-saude-clinicas-curitiba.svg",
+ "alt": "Profissional de laboratório ajusta monitor em bancada enquanto colegas trabalham em análises clínicas",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "analise-ergonomica-do-trabalho",
+ "faq": [
+  "Ergonomia também se aplica a clínicas e laboratórios?",
+  "Sim. Recepção, coleta, bancada de análises, triagem, digitação de laudos e atendimento ao público são postos e atividades de trabalho. A NR-17 trata das condições de trabalho de forma ampla, incluindo mobiliário, equipamentos, organização do trabalho e movimentação de materiais, o que alcança a rotina de quem atende, coleta, analisa e registra.",
+  "Quais são os pontos de atenção mais frequentes na saúde?",
+  "A altura e o alcance na bancada e no microscópio, o tempo sentado ou em pé na mesma postura, a repetição em coleta e pipetagem, a posição de telas e cadeiras na recepção e na digitação, e o esforço ao movimentar pacientes, macas, cadeiras de rodas e materiais. A avaliação observa a tarefa real de cada função, sem aplicar a mesma receita para todos os setores.",
+  "Quando uma clínica ou laboratório deve procurar uma avaliação ergonômica?",
+  "Quando há queixas recorrentes da equipe, afastamentos ligados ao trabalho, abertura ou reforma de unidade, mudança de layout ou de equipamentos, aumento de demanda ou uma exigência recebida. A avaliação ergonômica preliminar ajuda a reconhecer a situação e a definir se há necessidade de aprofundamento por meio da AET."
+ ],
+ "content": [
+  [
+   "A clínica e o laboratório também são ambientes de trabalho",
+   "Quem pensa em ergonomia costuma imaginar escritório ou fábrica, mas clínicas, laboratórios e serviços de saúde de Curitiba e da Região Metropolitana concentram uma rotina intensa e variada: recepção e agendamento em tela, coleta de amostras, bancada de análises com microscópio e pipetagem, triagem, digitação de laudos e apoio à movimentação de pacientes. Cada uma dessas tarefas tem exigências próprias sobre o corpo e a atenção de quem trabalha, e é esse conjunto que a ergonomia observa."
+  ],
+  [
+   "Recepção, coleta e bancada: onde a postura encontra a precisão",
+   "Na recepção, pesam a posição da tela, do teclado e da cadeira, o alcance de documentos e equipamentos e a alternância entre atender em pé e sentado. Na coleta e na bancada, entram a altura da superfície, o alcance de tubos e reagentes, o uso prolongado do microscópio, a repetição de movimentos finos e o tempo na mesma postura. Como o ritmo muda entre horários comuns e picos de atendimento, a avaliação considera a rotina real, incluindo os momentos de maior demanda."
+  ],
+  [
+   "Movimentação de pacientes e de materiais",
+   "Em clínicas e serviços de saúde, parte do esforço está em movimentar pessoas e materiais: acompanhar pacientes, manusear cadeiras de rodas e macas, transportar amostras, caixas de insumos e equipamentos entre salas e andares. Peso, frequência, altura de pega, trajeto e espaço de circulação entram na análise, como em qualquer movimentação tratada pela NR-17. Separar o que é tarefa de atendimento do que é tarefa de transporte ajuda a definir medidas que funcionam para cada uma."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na saúde",
+   "Clínicas e laboratórios que pesquisam ergonomia em Curitiba costumam perguntar também sobre AET para serviços de saúde, laudo ergonômico, treinamento de NR-17 para equipes assistenciais e administrativas e como o tema entra no PGR da instituição. As respostas dependem do tipo de serviço, do número de postos e das tarefas de cada função. Escopo, formato e agenda de uma avaliação são confirmados diretamente com a equipe, conforme a realidade da instituição, sem pacote fechado presumido."
+  ],
+  [
+   "Como preparar a avaliação no seu serviço de saúde",
+   "Reúna um retrato simples: tipos de atendimento, setores e funções envolvidos, tarefas com mais queixas, equipamentos e mobiliário atuais e documentos de gestão de riscos que a instituição já possui. Evite enviar dados de saúde de trabalhadores ou de pacientes nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua clínica ou laboratório em Curitiba ou na Região Metropolitana."
+  ]
+ ]
 }
 ];
+
