@@ -377,6 +377,95 @@ export const articles = [
    "Reúna um retrato simples: tipos de atendimento, setores e funções envolvidos, tarefas com mais queixas, equipamentos e mobiliário atuais e documentos de gestão de riscos que a instituição já possui. Evite enviar dados de saúde de trabalhadores ou de pacientes nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua clínica ou laboratório em Curitiba ou na Região Metropolitana."
   ]
  ]
+},
+{
+ "slug": "ergonomia-em-rio-branco-do-sul-por-onde-comecar",
+ "title": "Ergonomia em Rio Branco do Sul: por onde começar na sua empresa",
+ "description": "Guia de ergonomia para empresas de Rio Branco do Sul e da Região Metropolitana de Curitiba: indústria, cimento e minerais, logística, comércio e serviços, avaliação preliminar, AET, NR-17 e como organizar o primeiro passo.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-rio-branco-do-sul.svg",
+ "alt": "Especialista de ergonomia com prancheta observa trabalhadores em bancada de produção industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "consultoria-em-ergonomia",
+ "faq": [
+  "A ErghoPrev atende empresas em Rio Branco do Sul?",
+  "Sim. A ErghoPrev atende Curitiba e a Região Metropolitana, o que inclui Rio Branco do Sul. O atendimento começa entendendo a atividade da empresa, os postos envolvidos e o motivo da demanda, para então orientar se o caminho é avaliação preliminar, AET, consultoria, treinamento ou projeto ergonômico.",
+  "Que tipos de empresa em Rio Branco do Sul precisam olhar para a ergonomia?",
+  "Indústrias, empresas ligadas a cimento e minerais, operações logísticas, comércios e prestadoras de serviço, ou seja, qualquer empresa com postos de produção, estoque, expedição, atendimento ou escritório. A NR-17 trata das condições de trabalho de forma ampla, e a avaliação considera a tarefa real de cada setor, sem presumir uma regra idêntica para toda empresa.",
+  "Por onde uma empresa de Rio Branco do Sul começa?",
+  "Pelo reconhecimento da própria realidade: quais setores concentram queixas, quais tarefas exigem mais esforço, repetição ou tempo na mesma postura e quais documentos de gestão de riscos já existem. Com esse retrato inicial, a avaliação ergonômica preliminar ajuda a definir prioridades e se há necessidade de aprofundamento por AET."
+ ],
+ "content": [
+  [
+   "Indústria, cimento, minerais, logística e serviços na Região Metropolitana",
+   "Rio Branco do Sul integra a Região Metropolitana de Curitiba com um perfil marcado por indústrias, atividades ligadas a cimento e minerais, logística, comércios e serviços que atendem a cidade e a região. São empresas de portes variados, com postos de produção, manutenção, expedição, atendimento e escritório convivendo na mesma operação. É nesse trabalho real, com suas tarefas, ritmos e equipamentos, que a ergonomia precisa ser observada, e não em um modelo genérico copiado de outra empresa."
+  ],
+  [
+   "O que observar em produção, estoque, balcão e escritório",
+   "Em bancadas de produção e montagem, os pontos de atenção costumam ser a altura da superfície de trabalho, o alcance de peças e ferramentas, a repetição dos movimentos e o tempo na mesma postura. Em estoque e expedição, entram o peso e a frequência da movimentação de materiais e os trajetos percorridos. No comércio, pesam o trabalho em pé prolongado, o balcão e o caixa. No escritório, a conversa muda: telas, cadeiras, organização da mesa e pausas entram no foco. Uma avaliação séria diferencia esses contextos em vez de aplicar a mesma receita em todos os setores."
+  ],
+  [
+   "Avaliação preliminar, AET e gestão de riscos",
+   "A NR-17 prevê a avaliação ergonômica preliminar como etapa inicial de reconhecimento das situações de trabalho e estabelece hipóteses em que a análise deve ser aprofundada pela Análise Ergonômica do Trabalho, a AET. As informações levantadas conversam com o gerenciamento de riscos ocupacionais e com o PGR da empresa, previsto na NR-01, apoiando um plano de ação com prioridades e responsáveis. Documento isolado, sem conexão com a gestão, tende a virar papel arquivado."
+  ],
+  [
+   "Manutenção, turnos e ritmo de produção",
+   "Em operações industriais e logísticas, a organização do trabalho também entra na análise: ritmo de produção, distribuição de tarefas ao longo do turno, pausas, rodízio quando ele existe e a forma como picos de demanda são absorvidos pela equipe. Na manutenção, somam-se posturas adotadas em espaços restritos, uso de ferramentas e movimentação de peças. Observar como o trabalho acontece nos diferentes turnos ajuda a não reduzir a ergonomia a um único momento do dia."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na Região Metropolitana",
+   "Empresas de Rio Branco do Sul que pesquisam ergonomia costumam perguntar também sobre laudo ergonômico, AET para indústria e logística, ergonomia em Almirante Tamandaré e em Curitiba, treinamento de equipes e como preparar a empresa para uma exigência de cliente ou fiscalização. Cada resposta depende do setor, do número de postos e do motivo da demanda. O que não muda é o caminho: entender a tarefa, avaliar com critério e transformar achados em medidas acompanhadas."
+  ],
+  [
+   "Primeiro passo para empresas de Rio Branco do Sul",
+   "Organize o básico antes do contato: ramo de atividade, região da cidade onde a unidade fica, setores com mais queixas, número aproximado de postos e documentos de segurança e saúde que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa. Com esse retrato, a ErghoPrev orienta o escopo adequado para a sua realidade em Rio Branco do Sul ou em outra cidade da Região Metropolitana. Fale com a equipe pelo (41) 99780-1951 e conte como é o trabalho na sua empresa."
+  ]
+ ]
+},
+{
+ "slug": "ergonomia-em-call-center-e-atendimento-em-curitiba-como-avaliar",
+ "title": "Ergonomia em call center e atendimento em Curitiba: como avaliar postos com tela e headset",
+ "description": "Guia de ergonomia para call centers e centrais de atendimento de Curitiba e Região Metropolitana: postos com tela e headset, ritmo de chamadas, pausas, mobiliário e ajustes, NR-17, avaliação preliminar e quando a análise pede AET.",
+ "category": "Guia",
+ "image": "/assets/conteudo-call-center-atendimento-curitiba.svg",
+ "alt": "Operadores de central de atendimento com headset trabalham em postos ajustáveis com monitores",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "analise-ergonomica-do-trabalho",
+ "faq": [
+  "Ergonomia também se aplica a call center e teleatendimento?",
+  "Sim. Postos de atendimento com tela, teclado e headset são postos de trabalho, e a NR-17 trata das condições de trabalho de forma ampla, incluindo mobiliário, equipamentos e organização do trabalho. Ritmo de chamadas, tempo em ligação, registros em sistema e pausas fazem parte da tarefa real que a avaliação observa.",
+  "Quais são os pontos de atenção mais frequentes no atendimento?",
+  "A altura e a distância da tela, a posição da cadeira e do apoio para os pés, o alcance de teclado e mouse, o ajuste e o uso prolongado do headset, a postura mantida durante as ligações e a organização das pausas ao longo do turno. A avaliação observa a rotina real de cada operação, sem aplicar a mesma receita para todos os postos.",
+  "Quando uma central de atendimento deve procurar uma avaliação ergonômica?",
+  "Quando há queixas recorrentes da equipe, afastamentos ligados ao trabalho, abertura ou ampliação da operação, mudança de layout, de mobiliário ou de sistema, aumento do volume de chamadas ou uma exigência recebida. A avaliação ergonômica preliminar ajuda a reconhecer a situação e a definir se há necessidade de aprofundamento por meio da AET."
+ ],
+ "content": [
+  [
+   "A central de atendimento também é um ambiente de trabalho",
+   "Quem pensa em ergonomia costuma imaginar escritório comum ou fábrica, mas call centers e centrais de atendimento de Curitiba e da Região Metropolitana concentram uma rotina intensa e específica: operadores em postos com tela e headset, atendendo chamadas em sequência, registrando informações em sistema e seguindo roteiros ao longo de todo o turno. Cada posto parece igual ao outro na foto, mas a tarefa real varia com o tipo de atendimento, o volume de ligações e a organização de cada operação, e é esse conjunto que a ergonomia observa."
+  ],
+  [
+   "Posto com tela e headset: mobiliário e ajustes",
+   "No posto de atendimento, pesam a altura e a distância do monitor, a posição do teclado e do mouse, o ajuste da cadeira para diferentes pessoas que compartilham o mesmo posto em turnos distintos e a existência de apoio adequado para pés e antebraços. O headset, usado por horas, também entra na análise: ajuste, lado de uso e alternância quando prevista, além do volume e da qualidade do áudio que fazem o operador elevar a voz ou aproximar o corpo da tela. Como os postos costumam ser compartilhados, a possibilidade real de ajustar o mobiliário a cada turno faz diferença."
+  ],
+  [
+   "Ritmo de chamadas, registros e demanda cognitiva",
+   "Atender não é só falar: há escuta, leitura de telas, digitação simultânea, consulta a sistemas e decisões rápidas durante a ligação. Entram na análise o ritmo imposto pelo fluxo de chamadas, o tempo médio de atendimento esperado, o trabalho pós-chamada para registrar e concluir o contato e a forma como filas e picos são distribuídos. Essa demanda sobre atenção e voz faz parte das exigências da tarefa e ajuda a entender queixas que não se explicam apenas pelo mobiliário."
+  ],
+  [
+   "Pausas e organização do trabalho no teleatendimento",
+   "A organização do trabalho em centrais de atendimento inclui a previsão de pausas, a distribuição delas ao longo do turno, a alternância de atividades quando ela existe e a forma como intervalos são afetados nos horários de pico. A avaliação observa como as pausas acontecem na prática, e não só como estão descritas no papel, e como supervisores e escalas lidam com ausências, treinamentos e mudanças de campanha. São esses arranjos que sustentam, ou desgastam, a rotina de quem atende."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia em atendimento",
+   "Centrais de atendimento que pesquisam ergonomia em Curitiba costumam perguntar também sobre AET para teleatendimento, laudo ergonômico, treinamento de NR-17 para equipes de atendimento e supervisores, ergonomia para trabalho sentado e como o tema entra no PGR da empresa. As respostas dependem do tamanho da operação, do número de postos e do tipo de atendimento prestado. Escopo, formato e agenda de uma avaliação são confirmados diretamente com a equipe, conforme a realidade da empresa, sem pacote fechado presumido."
+  ],
+  [
+   "Como preparar a avaliação na sua central de atendimento",
+   "Reúna um retrato simples: tipo de atendimento realizado, número aproximado de postos e de operadores por turno, turnos praticados, mobiliário e headsets atuais, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua central em Curitiba ou na Região Metropolitana."
+  ]
+ ]
 }
 ];
-
