@@ -467,5 +467,95 @@ export const articles = [
    "Reúna um retrato simples: tipo de atendimento realizado, número aproximado de postos e de operadores por turno, turnos praticados, mobiliário e headsets atuais, setores com mais queixas e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua central em Curitiba ou na Região Metropolitana."
   ]
  ]
+},
+{
+ "slug": "ergonomia-em-piraquara-por-onde-comecar",
+ "title": "Ergonomia em Piraquara: por onde começar na sua empresa",
+ "description": "Guia de ergonomia para empresas de Piraquara e da Região Metropolitana de Curitiba: indústria, logística, comércio e serviços, avaliação preliminar, AET, NR-17 e como organizar o primeiro passo.",
+ "category": "Guia",
+ "image": "/assets/conteudo-ergonomia-piraquara.svg",
+ "alt": "Especialista de ergonomia com prancheta avalia trabalhador em bancada industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "consultoria-em-ergonomia",
+ "faq": [
+  "A ErghoPrev atende empresas em Piraquara?",
+  "Sim. A ErghoPrev atende Curitiba e a Região Metropolitana, o que inclui Piraquara. O atendimento começa entendendo a atividade da empresa, os postos envolvidos e o motivo da demanda, para então orientar se o caminho é avaliação preliminar, AET, consultoria, treinamento ou projeto ergonômico.",
+  "Que tipos de empresa em Piraquara precisam olhar para a ergonomia?",
+  "Indústrias, operações logísticas, comércios e prestadoras de serviço, ou seja, qualquer empresa com postos de produção, estoque, expedição, atendimento ou escritório. A NR-17 trata das condições de trabalho de forma ampla, e a avaliação considera a tarefa real de cada setor, sem presumir uma regra idêntica para toda empresa.",
+  "Por onde uma empresa em Piraquara começa?",
+  "Pelo reconhecimento da própria realidade: quais setores concentram queixas, quais tarefas exigem mais esforço, repetição ou tempo na mesma postura e quais documentos de gestão de riscos já existem. Com esse retrato inicial, a avaliação ergonômica preliminar ajuda a definir prioridades e se há necessidade de aprofundamento por AET."
+ ],
+ "content": [
+  [
+   "Indústria, logística, comércio e serviços na Região Metropolitana",
+   "Piraquara integra a Região Metropolitana de Curitiba com empresas de portes variados: indústrias, centros de distribuição e operações logísticas, comércios e prestadoras de serviço que atendem a cidade e a região. São operações em que postos de produção, manutenção, estoque, expedição, atendimento e escritório convivem no mesmo dia a dia. É nesse trabalho real, com suas tarefas, ritmos e equipamentos, que a ergonomia precisa ser observada, e não em um modelo genérico copiado de outra empresa."
+  ],
+  [
+   "O que observar em produção, estoque, balcão e escritório",
+   "Em bancadas de produção e montagem, os pontos de atenção costumam ser a altura da superfície de trabalho, o alcance de peças e ferramentas, a repetição dos movimentos e o tempo na mesma postura. Em estoque e expedição, entram o peso e a frequência da movimentação de materiais e os trajetos percorridos. No comércio, pesam o trabalho em pé prolongado, o balcão e o caixa. No escritório, a conversa muda: telas, cadeiras, organização da mesa e pausas entram no foco. Uma avaliação séria diferencia esses contextos em vez de aplicar a mesma receita em todos os setores."
+  ],
+  [
+   "Avaliação preliminar, AET e gestão de riscos",
+   "A NR-17 prevê a avaliação ergonômica preliminar como etapa inicial de reconhecimento das situações de trabalho e estabelece hipóteses em que a análise deve ser aprofundada pela Análise Ergonômica do Trabalho, a AET. As informações levantadas conversam com o gerenciamento de riscos ocupacionais e com o PGR da empresa, previsto na NR-01, apoiando um plano de ação com prioridades e responsáveis. Documento isolado, sem conexão com a gestão, tende a virar papel arquivado."
+  ],
+  [
+   "Turnos, ritmo e organização do trabalho",
+   "Em operações industriais e logísticas, a organização do trabalho também entra na análise: ritmo de produção, distribuição de tarefas ao longo do turno, pausas, rodízio quando ele existe e a forma como picos de demanda são absorvidos pela equipe. Na manutenção, somam-se posturas adotadas em espaços restritos, uso de ferramentas e movimentação de peças. Observar como o trabalho acontece nos diferentes turnos ajuda a não reduzir a ergonomia a um único momento do dia."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na Região Metropolitana",
+   "Empresas em Piraquara que pesquisam ergonomia costumam perguntar também sobre laudo ergonômico, AET para indústria e logística, ergonomia em Curitiba e em São José dos Pinhais, treinamento de equipes e como preparar a empresa para uma exigência de cliente ou fiscalização. Cada resposta depende do setor, do número de postos e do motivo da demanda. O que não muda é o caminho: entender a tarefa, avaliar com critério e transformar achados em medidas acompanhadas."
+  ],
+  [
+   "Primeiro passo para empresas em Piraquara",
+   "Organize o básico antes do contato: ramo de atividade, região da cidade onde a unidade fica, setores com mais queixas, número aproximado de postos e documentos de segurança e saúde que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa. Com esse retrato, a ErghoPrev orienta o escopo adequado para a sua realidade em Piraquara ou em outra cidade da Região Metropolitana. Fale com a equipe pelo (41) 99780-1951 e conte como é o trabalho na sua empresa."
+  ]
+ ]
+},
+{
+ "slug": "ergonomia-na-industria-e-producao-em-curitiba-como-avaliar",
+ "title": "Ergonomia na indústria e na produção em Curitiba: como avaliar linhas, postos e ritmo",
+ "description": "Guia de ergonomia para indústrias e linhas de produção de Curitiba e Região Metropolitana: repetitividade, ritmo, postos em pé e sentados, movimentação de materiais, NR-17, avaliação preliminar e quando a análise pede AET.",
+ "category": "Guia",
+ "image": "/assets/conteudo-industria-producao-curitiba.svg",
+ "alt": "Especialista com prancheta observa trabalhadores em linha de produção industrial",
+ "imageWidth": 1200,
+ "imageHeight": 675,
+ "service": "analise-ergonomica-do-trabalho",
+ "faq": [
+  "Ergonomia na indústria é só ajustar bancada e cadeira?",
+  "Não. Na indústria e na produção, a ergonomia observa também o ritmo da linha, a repetitividade dos movimentos, a distribuição das tarefas, as pausas, a movimentação de materiais e a forma como picos de produção são absorvidos pela equipe. Mobiliário e bancada fazem parte do conjunto, mas não explicam sozinhos as queixas de um setor produtivo.",
+  "Quais são os pontos de atenção mais frequentes em linhas de produção?",
+  "A altura e o alcance na bancada ou na esteira, a repetição do mesmo gesto ao longo do turno, o tempo prolongado em pé ou sentado na mesma postura, o peso e a frequência da movimentação de peças, o ritmo imposto pela linha e a forma como as pausas acontecem na prática. A avaliação observa a rotina real de cada posto, sem aplicar a mesma receita para toda a fábrica.",
+  "Quando uma indústria deve procurar uma avaliação ergonômica?",
+  "Quando há queixas recorrentes da equipe, afastamentos ligados ao trabalho, abertura ou ampliação de uma linha, mudança de layout, de equipamento ou de produto, aumento do volume de produção ou uma exigência recebida. A avaliação ergonômica preliminar ajuda a reconhecer a situação e a definir se há necessidade de aprofundamento por meio da AET."
+ ],
+ "content": [
+  [
+   "A linha de produção como ela realmente funciona",
+   "Quem pensa em ergonomia na indústria costuma imaginar apenas bancadas e ferramentas, mas fábricas e setores produtivos de Curitiba e da Região Metropolitana concentram uma rotina específica: linhas de montagem e produção em sequência, postos que se repetem ao longo da esteira, metas de volume e turnos que se sucedem sobre os mesmos postos. Cada linha parece igual na foto, mas a tarefa real varia com o produto, o ritmo e a organização de cada operação, e é esse conjunto que a ergonomia observa."
+  ],
+  [
+   "Repetitividade, ritmo e exigência da tarefa",
+   "Em produção, um mesmo gesto pode se repetir centenas de vezes por turno, com peças, ferramentas e tempos definidos pela linha. Entram na análise o ritmo imposto pelo fluxo, o tempo de ciclo esperado, a força aplicada, a precisão exigida e a forma como variações de volume e retrabalho são distribuídos. Essa exigência sobre corpo e atenção ajuda a entender queixas que não se explicam apenas pela bancada ou pela cadeira."
+  ],
+  [
+   "Postos em pé, postos sentados e movimentação de materiais",
+   "Postos em pé prolongado pedem atenção à altura da superfície, ao alcance, ao apoio para os pés e à possibilidade de alternância quando ela existe. Postos sentados pedem ajuste real da cadeira e da bancada para pessoas diferentes que compartilham o mesmo posto em turnos distintos. Entre um posto e outro, a movimentação de materiais completa o retrato: peso, frequência, distância percorrida, forma de pega e uso de equipamentos de apoio entram na avaliação."
+  ],
+  [
+   "Pausas, rodízio e organização do trabalho na produção",
+   "A organização do trabalho na indústria inclui a previsão de pausas, a distribuição delas ao longo do turno, o rodízio de tarefas quando ele existe e a forma como intervalos são afetados nos horários de pico e nas trocas de turno. A avaliação observa como esses arranjos acontecem na prática, e não só como estão descritos no papel, e como supervisores e escalas lidam com ausências, treinamentos e mudanças de produto ou de campanha. São esses arranjos que sustentam, ou desgastam, a rotina de quem produz."
+  ],
+  [
+   "Outras pessoas pesquisaram: ergonomia na indústria",
+   "Indústrias que pesquisam ergonomia em Curitiba costumam perguntar também sobre AET para linhas de produção, laudo ergonômico, ergonomia para movimentação de cargas, ergonomia para trabalho em pé, treinamento de NR-17 para equipes e lideranças e como o tema entra no PGR da empresa. As respostas dependem do tamanho da operação, do número de postos e do tipo de produto fabricado. Escopo, formato e agenda de uma avaliação são confirmados diretamente com a equipe, conforme a realidade da empresa, sem pacote fechado presumido."
+  ],
+  [
+   "Como preparar a avaliação na sua indústria",
+   "Reúna um retrato simples: tipo de produto e de processo, número aproximado de postos e de trabalhadores por turno, turnos praticados, linhas ou setores com mais queixas, equipamentos e bancadas atuais e documentos de gestão de riscos que a empresa já possui. Evite enviar dados de saúde de trabalhadores nessa etapa inicial. Com essas informações, a ErghoPrev orienta se o caminho é a avaliação preliminar, o aprofundamento por meio da AET, consultoria ou treinamento. Fale com a equipe pelo (41) 99780-1951 e conte como é a rotina da sua produção em Curitiba ou na Região Metropolitana."
+  ]
+ ]
 }
 ];
